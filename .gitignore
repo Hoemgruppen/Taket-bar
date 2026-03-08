@@ -1,0 +1,7 @@
+.DS_Store
+Potential images/
+background info/
+thoughts/
+.claude/
+*.md
+!README.md

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taket Uteservering — Kristiansund | Byens beste utsikt</title>
+    <meta name="description" content="Taket Uteservering er Kristiansunds eneste takrestaurant med panoramautsikt over havna. Åpen mai–september. Burgere, drinker og byens beste utsikt.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Taket Uteservering — Kristiansund">
+    <meta property="og:description" content="Byens beste utsikt. Takrestaurant med panoramautsikt over Kristiansund havn. Åpen mai–september.">
+    <meta property="og:image" content="images/hero.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Taket Uteservering",
+        "description": "Kristiansunds eneste takrestaurant med panoramautsikt over havna.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Hauggata 16",
+            "addressLocality": "Kristiansund",
+            "postalCode": "6509",
+            "addressCountry": "NO"
+        },
+        "telephone": "+4741840297",
+        "url": "https://www.facebook.com/TaketKSU/",
+        "servesCuisine": ["Burger", "Pizza", "Norsk"],
+        "priceRange": "$$",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "14:00",
+            "closes": "22:00",
+            "validFrom": "2026-05-01",
+            "validThrough": "2026-09-30"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Taket Uteservering — til toppen">
+                <svg class="logo-svg" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- T -->
+                    <line x1="2" y1="2" x2="28" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="15" y1="2" x2="15" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <!-- A -->
+                    <line x1="32" y1="32" x2="44" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="44" y1="2" x2="56" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="37" y1="20" x2="51" y2="20" stroke="currentColor" stroke-width="2"/>
+                    <!-- K -->
+                    <line x1="62" y1="2" x2="62" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="62" y1="18" x2="78" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="62" y1="18" x2="78" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <!-- E -->
+                    <line x1="84" y1="2" x2="84" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="84" y1="2" x2="104" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="84" y1="17" x2="100" y2="17" stroke="currentColor" stroke-width="2"/>
+                    <line x1="84" y1="32" x2="104" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <!-- T -->
+                    <line x1="110" y1="2" x2="136" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                    <line x1="123" y1="2" x2="123" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                    <!-- Uteservering text -->
+                    <text x="0" y="46" font-family="Outfit, sans-serif" font-size="11" font-weight="300" letter-spacing="3" fill="currentColor">UTESERVERING</text>
+                </svg>
+            </a>
+
+            <div class="nav-season-badge" id="navSeasonBadge"></div>
+
+            <button class="hamburger" id="hamburger" aria-label="Meny" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#om">Om oss</a></li>
+                <li><a href="#utsikten">Utsikten</a></li>
+                <li><a href="#mat">Mat & Drikke</a></li>
+                <li><a href="#stemning">Stemning</a></li>
+                <li><a href="#praktisk">Praktisk</a></li>
+                <li><a href="#booking" class="nav-cta">Bestill bord</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-image">
+            <img src="images/hero.jpg" alt="Taket Uteservering med utsikt over Kristiansund havn" width="1920" height="2560" fetchpriority="high">
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <svg class="hero-logo" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg" aria-label="TAKET">
+                    <line x1="2" y1="2" x2="28" y2="2" stroke="white" stroke-width="3"/>
+                    <line x1="15" y1="2" x2="15" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="32" y1="32" x2="44" y2="2" stroke="white" stroke-width="3"/>
+                    <line x1="44" y1="2" x2="56" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="37" y1="20" x2="51" y2="20" stroke="white" stroke-width="2.5"/>
+                    <line x1="62" y1="2" x2="62" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="62" y1="18" x2="78" y2="2" stroke="white" stroke-width="3"/>
+                    <line x1="62" y1="18" x2="78" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="84" y1="2" x2="84" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="84" y1="2" x2="104" y2="2" stroke="white" stroke-width="3"/>
+                    <line x1="84" y1="17" x2="100" y2="17" stroke="white" stroke-width="2.5"/>
+                    <line x1="84" y1="32" x2="104" y2="32" stroke="white" stroke-width="3"/>
+                    <line x1="110" y1="2" x2="136" y2="2" stroke="white" stroke-width="3"/>
+                    <line x1="123" y1="2" x2="123" y2="32" stroke="white" stroke-width="3"/>
+                    <text x="0" y="46" font-family="Outfit, sans-serif" font-size="11" font-weight="300" letter-spacing="3" fill="white">UTESERVERING</text>
+                </svg>
+                <p class="hero-subtitle">Kristiansund</p>
+                <h1 class="hero-tagline">Byens beste utsikt</h1>
+                <div class="hero-season-badge" id="heroSeasonBadge"></div>
+                <a href="#booking" class="btn btn-primary">Bestill bord</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OM TAKET ========== -->
+    <section class="section section-light" id="om">
+        <div class="container fade-in">
+            <h2 class="section-title">Om Taket</h2>
+            <div class="about-hero fade-in">
+                <img src="images/staff.jpg" alt="Ansatt på Taket Uteservering med havneutsikt i bakgrunnen" loading="lazy" width="800" height="1422">
+                <p class="section-intro">Taket Uteservering er Kristiansunds eneste takrestaurant &mdash; med panoramautsikt over havna, fjellene og byens pulserende liv. Siden gjenåpningen sommeren 2017 har Taket blitt en av byens mest populære sommerdestinasjoner.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <circle cx="24" cy="24" r="18"/>
+                            <path d="M6 24h36M24 6c-6 6-6 30 0 36M24 6c6 6 6 30 0 36"/>
+                        </svg>
+                    </div>
+                    <h3>Panoramautsikt</h3>
+                    <p>360-graders utsikt over Kristiansund havn, cruiseskip og omkringliggende fjell</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <path d="M8 40V16l16-8 16 8v24"/>
+                            <path d="M4 40h40"/>
+                            <path d="M16 28h16v12H16z"/>
+                        </svg>
+                    </div>
+                    <h3>V&aelig;rbeskyttelse</h3>
+                    <p>Store parasoller, varmelamper og to meter glassvegger &mdash; nyt utsikten uansett v&aelig;r</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <circle cx="24" cy="18" r="6"/>
+                            <path d="M14 36c0-5.5 4.5-10 10-10s10 4.5 10 10"/>
+                            <path d="M36 24c2-1 4 0 5 2s0 4-2 5"/>
+                        </svg>
+                    </div>
+                    <h3>Hundevennlig</h3>
+                    <p>Firbeinte venner er alltid velkomne p&aring; Taket</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                            <rect x="10" y="10" width="28" height="28" rx="3"/>
+                            <circle cx="18" cy="18" r="2" fill="currentColor"/>
+                            <circle cx="30" cy="18" r="2" fill="currentColor"/>
+                            <circle cx="18" cy="30" r="2" fill="currentColor"/>
+                            <circle cx="30" cy="30" r="2" fill="currentColor"/>
+                            <circle cx="24" cy="24" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Brettspill</h3>
+                    <p>Gratis utvalg av brettspill &mdash; perfekt for avslappede sommerdager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== UTSIKTEN ========== -->
+    <section class="section section-dark" id="utsikten">
+        <div class="container fade-in">
+            <h2 class="section-title section-title-light">Utsikten</h2>
+            <p class="section-intro section-intro-light">Det er utsikten som gjør Taket helt spesielt. Fra vår takrestaurant har du panoramautsikt over Kristiansund havn, med cruiseskip, fjell og den karakteristiske kystbyen som bakteppe.</p>
+
+            <div class="gallery-grid gallery-view">
+                <div class="gallery-item gallery-item-wide fade-in">
+                    <img src="images/panorama.jpg" alt="Panoramautsikt over Kristiansund havn fra Taket" loading="lazy" width="800" height="800">
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/cruise.jpg" alt="Utsikt fra Taket med cruisebåt i bakgrunnen" loading="lazy" width="800" height="533">
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/flag.jpg" alt="Taket-flagget vaier over Kristiansund havn" loading="lazy" width="800" height="800">
+                </div>
+                <div class="gallery-item gallery-item-wide fade-in">
+                    <img src="images/overview.jpg" alt="Gjester nyter solen på Taket med utsikt over havna" loading="lazy" width="800" height="534">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MAT & DRIKKE ========== -->
+    <section class="section section-light" id="mat">
+        <div class="container fade-in">
+            <h2 class="section-title">Mat & Drikke</h2>
+
+            <div class="food-layout">
+                <div class="food-image fade-in">
+                    <img src="images/food.jpg" alt="Burgere fra Burger Boost servert på Taket med havutsikt" loading="lazy" width="800" height="600">
+                </div>
+                <div class="food-text fade-in">
+                    <h3>Smak med utsikt</h3>
+                    <p>P&aring; Taket serverer vi deilige burgere fra <strong>Burger Boost</strong> og pizza fra <strong>SK6</strong> &mdash; begge en del av Hoemgruppen-familien. Kombiner med en forfriskende drink, iskald &oslash;l eller en slush mens du nyter panoramautsikten.</p>
+                    <ul class="food-highlights">
+                        <li>Burgere fra Burger Boost</li>
+                        <li>Pizza fra SK6</li>
+                        <li>Cocktails og drinker</li>
+                        <li>Slush og forfriskninger</li>
+                        <li>&Oslash;l og vin</li>
+                    </ul>
+                    <p class="food-note">Full meny tilgjengelig p&aring; stedet</p>
+                </div>
+            </div>
+
+            <div class="drinks-row fade-in">
+                <div class="drinks-image">
+                    <img src="images/drinks.jpg" alt="Fargerike drinker servert på Taket" loading="lazy" width="800" height="800">
+                </div>
+                <div class="drinks-image">
+                    <img src="images/beer.jpg" alt="Kald øl med utsikt over Kristiansund" loading="lazy" width="800" height="800">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STEMNING ========== -->
+    <section class="section section-accent" id="stemning">
+        <div class="container fade-in">
+            <h2 class="section-title section-title-light">Stemning</h2>
+            <p class="section-intro section-intro-light">Fra livlig 17. mai-feiring og fotballkvelder p&aring; storskjerm til rolige sommerdager med kaffe og brettspill &mdash; p&aring; Taket er det plass til alle typer sommerminner.</p>
+
+            <div class="gallery-grid gallery-atmosphere">
+                <div class="gallery-item fade-in">
+                    <img src="images/crowd.jpg" alt="Fullsatt 17. mai-feiring på Taket" loading="lazy" width="800" height="600">
+                    <span class="gallery-caption">17. mai p&aring; Taket</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/football.jpg" alt="Fotballkveld på storskjerm på Taket" loading="lazy" width="800" height="800">
+                    <span class="gallery-caption">Fotball p&aring; storskjerm</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/atmosphere.jpg" alt="Avslappet sommerdag på Taket" loading="lazy" width="800" height="800">
+                    <span class="gallery-caption">Sommerdager</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/evening.jpg" alt="Taket om kvelden med teltet og lyslenker" loading="lazy" width="800" height="600">
+                    <span class="gallery-caption">Sommerkveld</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/party1.jpg" alt="Venninner koser seg på Taket en sommerkveld" loading="lazy" width="800" height="534">
+                    <span class="gallery-caption">Sommerfest</span>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="images/party2.jpg" alt="Venner i dress feirer 17. mai på Taket" loading="lazy" width="800" height="1000">
+                    <span class="gallery-caption">17. mai-feiring</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRAKTISK INFO ========== -->
+    <section class="section section-light" id="praktisk">
+        <div class="container fade-in">
+            <h2 class="section-title">Praktisk info</h2>
+
+            <div class="info-grid">
+                <div class="info-card fade-in">
+                    <h3>Sesong</h3>
+                    <p class="info-highlight">Mai &ndash; September</p>
+                    <p>Vi holder &aring;pent gjennom sommersesongen, s&aring; lenge v&aelig;ret tillater det.</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>&Aring;pningstider</h3>
+                    <p class="info-highlight">14:00 &ndash; 22:00</p>
+                    <p>V&aelig;ravhengig &mdash; &laquo;Blir det fint, holder vi &aring;pent.&raquo;</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>Adresse</h3>
+                    <p class="info-highlight">Hauggata 16, Kristiansund</p>
+                    <p>P&aring; taket av Comfort Hotel Fosna. Ta trappen opp!</p>
+                </div>
+                <div class="info-card fade-in">
+                    <h3>Fasiliteter</h3>
+                    <ul class="info-list">
+                        <li>Store parasoller og varmelamper</li>
+                        <li>2 meter glassvegger</li>
+                        <li>Hundevennlig</li>
+                        <li>Gratis brettspill</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="entrance-section fade-in">
+                <img src="images/entrance.jpg" alt="Inngangspartiet til Taket Uteservering" loading="lazy" width="800" height="600">
+                <p class="entrance-caption">Inngangspartiet &mdash; ta trappen opp til Kristiansunds beste utsikt</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BORDBESTILLING ========== -->
+    <section class="section section-booking" id="booking">
+        <div class="container fade-in">
+            <h2 class="section-title section-title-light">Bestill bord</h2>
+            <p class="section-intro section-intro-light">Taket er popul&aelig;r &mdash; det kan v&aelig;re lurt &aring; reservere bord p&aring; forh&aring;nd. Kontakt oss via Facebook, telefon eller skjemaet under.</p>
+
+            <div class="booking-options">
+                <a href="https://www.facebook.com/TaketKSU/" target="_blank" rel="noopener" class="booking-card fade-in">
+                    <div class="booking-icon">
+                        <svg viewBox="0 0 48 48" fill="currentColor">
+                            <path d="M24 4C12.95 4 4 12.95 4 24c0 9.88 7.22 18.06 16.69 19.54V29.97h-4.7v-5.97h4.7v-4.8c0-4.64 2.76-7.2 6.99-7.2 2.02 0 4.14.36 4.14.36v4.56h-2.33c-2.3 0-3.02 1.43-3.02 2.89v3.47h5.13l-.82 5.97h-4.31v13.57C36.78 42.06 44 33.88 44 24 44 12.95 35.05 4 24 4z"/>
+                        </svg>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p>Send oss en melding p&aring; Facebook</p>
+                </a>
+
+                <a href="tel:+4741840297" class="booking-card fade-in">
+                    <div class="booking-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 6h20a4 4 0 014 4v28a4 4 0 01-4 4H14a4 4 0 01-4-4V10a4 4 0 014-4z"/>
+                            <line x1="20" y1="36" x2="28" y2="36"/>
+                        </svg>
+                    </div>
+                    <h3>Ring oss</h3>
+                    <p>+47 418 40 297</p>
+                </a>
+            </div>
+
+            <div class="booking-form-wrapper fade-in">
+                <h3>Send oss en henvendelse</h3>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Navn</label>
+                            <input type="text" id="name" name="name" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Dato</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Antall gjester</label>
+                            <input type="number" id="guests" name="guests" min="1" max="50" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Melding (valgfritt)</label>
+                        <textarea id="message" name="message" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-form">Send henvendelse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="kontakt">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <svg class="footer-logo" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg" aria-label="TAKET Uteservering">
+                        <line x1="2" y1="2" x2="28" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="15" y1="2" x2="15" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="32" y1="32" x2="44" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="44" y1="2" x2="56" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="37" y1="20" x2="51" y2="20" stroke="currentColor" stroke-width="2"/>
+                        <line x1="62" y1="2" x2="62" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="62" y1="18" x2="78" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="62" y1="18" x2="78" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="84" y1="2" x2="84" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="84" y1="2" x2="104" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="84" y1="17" x2="100" y2="17" stroke="currentColor" stroke-width="2"/>
+                        <line x1="84" y1="32" x2="104" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="110" y1="2" x2="136" y2="2" stroke="currentColor" stroke-width="2.5"/>
+                        <line x1="123" y1="2" x2="123" y2="32" stroke="currentColor" stroke-width="2.5"/>
+                        <text x="0" y="46" font-family="Outfit, sans-serif" font-size="11" font-weight="300" letter-spacing="3" fill="currentColor">UTESERVERING</text>
+                    </svg>
+                    <p class="footer-tagline">Kristiansunds eneste takrestaurant</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>Hauggata 16, 6509 Kristiansund</p>
+                    <p><a href="tel:+4741840297">+47 418 40 297</a></p>
+                    <p><a href="mailto:firmapost@hoemgruppen.no">firmapost@hoemgruppen.no</a></p>
+                </div>
+
+                <div class="footer-social">
+                    <h4>F&oslash;lg oss</h4>
+                    <a href="https://www.facebook.com/TaketKSU/" target="_blank" rel="noopener" class="footer-facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12c0-5.523-4.477-10-10-10z"/>
+                        </svg>
+                        Facebook
+                    </a>
+                </div>
+
+                <div class="footer-map">
+                    <h4>Finn oss</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1764.5!2d7.7344!3d63.1109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4611e3c1c1c1c1c1%3A0x0!2sHauggata+16%2C+6509+Kristiansund!5e0!3m2!1sno!2sno!4v1"
+                        width="100%"
+                        height="200"
+                        style="border:0; border-radius: 8px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Kart til Taket Uteservering, Hauggata 16, Kristiansund">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>En del av <a href="https://hoemgruppen.no" target="_blank" rel="noopener">Hoemgruppen</a></p>
+                <p>&copy; <span id="currentYear"></span> Taket Uteservering. Alle rettigheter forbeholdt.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
